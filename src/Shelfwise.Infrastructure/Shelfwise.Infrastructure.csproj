@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Shelfwise.Application\Shelfwise.Application.csproj" />
+    <ProjectReference Include="..\Shelfwise.Domain\Shelfwise.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Shelfwise.Api.IntegrationTests" />
+  </ItemGroup>
+
+</Project>

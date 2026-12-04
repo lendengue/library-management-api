@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Shelfwise.Api\Shelfwise.Api.csproj" />
+    <ProjectReference Include="..\..\src\Shelfwise.Application\Shelfwise.Application.csproj" />
+    <ProjectReference Include="..\..\src\Shelfwise.Domain\Shelfwise.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Shelfwise.Infrastructure\Shelfwise.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

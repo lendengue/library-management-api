@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Shelfwise.Api/Shelfwise.Api.csproj" />
+    <Project Path="src/Shelfwise.Application/Shelfwise.Application.csproj" />
+    <Project Path="src/Shelfwise.Domain/Shelfwise.Domain.csproj" />
+    <Project Path="src/Shelfwise.Infrastructure/Shelfwise.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Shelfwise.Api.IntegrationTests/Shelfwise.Api.IntegrationTests.csproj" />
+    <Project Path="tests/Shelfwise.Application.UnitTests/Shelfwise.Application.UnitTests.csproj" />
+    <Project Path="tests/Shelfwise.ArchitectureTests/Shelfwise.ArchitectureTests.csproj" />
+    <Project Path="tests/Shelfwise.Domain.UnitTests/Shelfwise.Domain.UnitTests.csproj" />
+  </Folder>
+</Solution>

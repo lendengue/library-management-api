@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Shelfwise.Application\Shelfwise.Application.csproj" />
+  </ItemGroup>
+
+</Project>
